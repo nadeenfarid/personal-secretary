@@ -1,6 +1,0 @@
-{
-  "name": "personal-secretary",
-  "version": "1.0.0",
-  "description": "Personal secretary over your connected email, calendar and Notion: daily briefs, inbox triage, booking and moving meetings, change alerts, and emails sent only after your approval.",
-  "author": { "name": "Nadin" }
-}
