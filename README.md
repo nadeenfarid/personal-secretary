@@ -108,8 +108,8 @@ You are responsible for the messages sent and actions approved from your account
 
 ## 🙋 Need help setting it up?
 
-Want it installed and tuned for you or your team (rules, VIPs, tone, automations)? Book a setup session: **<[your website / booking link](https://nadin-elshafey.netlify.app/)>**
+Want it installed and tuned for you or your team (rules, VIPs, tone, automations)? Book a setup session: **<[(https://nadin-elshafey.netlify.app/)]>**
 
 ---
 
-Made by **Nadin** · <LinkedIn (https://www.linkedin.com/in/nadin-elshafey/)> · Licensed under <license  MIT>
+Made by **Nadin** · <LinkedIn (https://www.linkedin.com/in/nadin-elshafey/)> · Licensed under license  MIT
