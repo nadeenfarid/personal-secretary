@@ -5,6 +5,8 @@ Personal Secretary is a skill/plugin for **Claude** (and other apps that support
 
 > Your data stays between your AI assistant and your own accounts. This project has no server, no database and never sees your emails.
 
+📦 Also on **[Agensi](https://www.agensi.io/skills/personal-secretary)** · 📱 Prefer a phone app? Try **[My Secretary](https://github.com/nadeenfarid/my-secretary-app)**
+
 ---
 
 ## ✨ What it does
@@ -50,7 +52,7 @@ Personal Secretary is a skill/plugin for **Claude** (and other apps that support
 
 ### Option B – Claude Code (plugin marketplace)
 ```
-/plugin marketplace add <your-github-username>/personal-secretary
+/plugin marketplace add nadeenfarid/personal-secretary
 /plugin install personal-secretary@personal-secretary
 ```
 
@@ -108,7 +110,7 @@ You are responsible for the messages sent and actions approved from your account
 
 ## 🙋 Need help setting it up?
 
-Want it installed and tuned for you or your team (rules, VIPs, tone, automations)? Book a setup session: **<[(https://nadin-elshafey.netlify.app/)]>**
+Want it installed and tuned for you or your team (rules, VIPs, tone, automations)? **[Book a setup session](https://nadin-elshafey.netlify.app/)**
 
 ---
 
